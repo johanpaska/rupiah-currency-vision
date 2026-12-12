@@ -2,6 +2,7 @@
 
 ![Rupiah Currency Vision AI Banner](static/banner.png)
 
+[![CI](https://github.com/johanpaska/rupiah-currency-vision/actions/workflows/ci.yml/badge.svg)](https://github.com/johanpaska/rupiah-currency-vision/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.111-009688?logo=fastapi&logoColor=white)
 ![Ultralytics YOLO](https://img.shields.io/badge/YOLO-Ultralytics-00FFFF)
