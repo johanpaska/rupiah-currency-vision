@@ -1,0 +1,3 @@
+# Mark frontend static assets as vendored/documentation so GitHub highlights Python (FastAPI + YOLO)
+static/** linguist-vendored
+templates/** linguist-vendored
