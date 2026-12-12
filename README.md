@@ -1,5 +1,7 @@
 # Rupiah Currency Vision AI — Real-Time Banknote Detection & Total Counter
 
+![Rupiah Currency Vision AI Banner](static/banner.png)
+
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.111-009688?logo=fastapi&logoColor=white)
 ![Ultralytics YOLO](https://img.shields.io/badge/YOLO-Ultralytics-00FFFF)
